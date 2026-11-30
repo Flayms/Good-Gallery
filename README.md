@@ -80,24 +80,24 @@ To host it yourself, extract `good-gallery-<version>-web.zip` from the [releases
 
 Open **Settings**, add a folder as a library and wait for the first indexing to finish. Then:
 
-| Where   | Key                           | Does                                |
-| ------- | ----------------------------- | ----------------------------------- |
-| Gallery | Ctrl + mouse wheel            | Bigger or smaller tiles             |
-| Gallery | Hold the middle mouse button  | Autoscroll                          |
-| Gallery | Ctrl + B                      | Hide or show the sidebar            |
-| Gallery | Enter, or a double-click      | Open in the viewer                  |
-| Gallery | Click, Ctrl + click, Shift + click | Select one, add or remove one, add a range |
-| Gallery | Ctrl + A / Esc                | Select all / clear the selection    |
-| Viewer  | ← / →                         | Previous / next                     |
-| Viewer  | + / − / 0, mouse wheel, click | Zoom in, out, fit                   |
-| Viewer  | I / F                         | Info panel / filmstrip              |
-| Viewer  | P                             | Face regions                        |
-| Viewer  | Space, ↑ / ↓                  | Play or pause a video, volume       |
-| Viewer  | E                             | Edit the photo                      |
-| Viewer  | Esc                           | Close (while editing: stop editing; while cropping: leave the crop) |
-| Editing | Ctrl + Z / Ctrl + Shift + Z   | Undo / redo                         |
-| Editing | Hold \\                       | Compare with the photo before these changes |
-| Editing | Double-click a slider         | Reset it                            |
+| Where   | Key                                | Does                                                                |
+| ------- | ---------------------------------- | ------------------------------------------------------------------- |
+| Gallery | Ctrl + mouse wheel                 | Bigger or smaller tiles                                             |
+| Gallery | Hold the middle mouse button       | Autoscroll                                                          |
+| Gallery | Ctrl + B                           | Hide or show the sidebar                                            |
+| Gallery | Enter, or a double-click           | Open in the viewer                                                  |
+| Gallery | Click, Ctrl + click, Shift + click | Select one, add or remove one, add a range                          |
+| Gallery | Ctrl + A / Esc                     | Select all / clear the selection                                    |
+| Viewer  | ← / →                              | Previous / next                                                     |
+| Viewer  | + / − / 0, mouse wheel, click      | Zoom in, out, fit                                                   |
+| Viewer  | I / F                              | Info panel / filmstrip                                              |
+| Viewer  | P                                  | Face regions                                                        |
+| Viewer  | Space, ↑ / ↓                       | Play or pause a video, volume                                       |
+| Viewer  | E                                  | Edit the photo                                                      |
+| Viewer  | Esc                                | Close (while editing: stop editing; while cropping: leave the crop) |
+| Editing | Ctrl + Z / Ctrl + Shift + Z        | Undo / redo                                                         |
+| Editing | Hold \\                            | Compare with the photo before these changes                         |
+| Editing | Double-click a slider              | Reset it                                                            |
 
 Edited photos saved over their original show _Revert to original_ in the info panel.
 
@@ -129,22 +129,22 @@ Development builds keep their data in `%APPDATA%\good-gallery-rust` (Linux: `~/.
 
 ### Commands
 
-| Command                                                 | Does                                                                                   |
-| ------------------------------------------------------- | -------------------------------------------------------------------------------------- |
-| `cargo run -p app`                                      | Run the app (`-- --data-dir <folder>` for another data folder)                         |
-| `cargo test --workspace`                                | All tests, including UI snapshots (`UPDATE_SNAPSHOTS=1` rewrites them)                 |
-| `cargo clippy --workspace --all-targets -- -D warnings` | Lint                                                                                   |
-| `cargo fmt --all`                                       | Format                                                                                 |
-| `cargo xtask check-specs`                               | Check that specs and tests reference each other                                        |
+| Command                                                 | Does                                                                                                                                                                                                              |
+| ------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `cargo run -p app`                                      | Run the app (`-- --data-dir <folder>` for another data folder)                                                                                                                                                    |
+| `cargo test --workspace`                                | All tests, including UI snapshots (`UPDATE_SNAPSHOTS=1` rewrites them)                                                                                                                                            |
+| `cargo clippy --workspace --all-targets -- -D warnings` | Lint                                                                                                                                                                                                              |
+| `cargo fmt --all`                                       | Format                                                                                                                                                                                                            |
+| `cargo xtask check-specs`                               | Check that specs and tests reference each other                                                                                                                                                                   |
 | `cargo xtask screenshots`                               | Render the screenshots above from a generated demo library (needs exiftool and ffmpeg). After every release, the _Screenshots_ workflow does it on Windows and offers changes on the `screenshots-refresh` branch |
-| `cargo xtask dist`                                      | Build the installer and portable zip, or on Linux the `.tar.gz`, into `target/dist/`   |
-| `cargo xtask icons`                                     | Write the lucide icons named in `app::icons` and render the app icon from its SVG      |
-| `cargo xtask places`                                    | Rebuild the places named from GPS positions from GeoNames (needs `curl`)               |
-| `cargo xtask map`                                       | Rebuild the world map from Natural Earth (needs `curl`)                               |
-| `cargo xtask countries`                                 | Rebuild the country names in every language from Unicode CLDR (needs `curl`)           |
-| `cargo xtask web`                                       | Build the browser version into `target/web/`                                           |
-| `cargo xtask web-test`                                  | Build the browser version and run its tests in Chromium                                |
-| `cargo xtask release`                                   | Cut a release (see below)                                                              |
+| `cargo xtask dist`                                      | Build the installer and portable zip, or on Linux the `.tar.gz`, into `target/dist/`                                                                                                                              |
+| `cargo xtask icons`                                     | Write the lucide icons named in `app::icons` and render the app icon from its SVG                                                                                                                                 |
+| `cargo xtask places`                                    | Rebuild the places named from GPS positions from GeoNames (needs `curl`)                                                                                                                                          |
+| `cargo xtask map`                                       | Rebuild the world map from Natural Earth (needs `curl`)                                                                                                                                                           |
+| `cargo xtask countries`                                 | Rebuild the country names in every language from Unicode CLDR (needs `curl`)                                                                                                                                      |
+| `cargo xtask web`                                       | Build the browser version into `target/web/`                                                                                                                                                                      |
+| `cargo xtask web-test`                                  | Build the browser version and run its tests in Chromium                                                                                                                                                           |
+| `cargo xtask release`                                   | Cut a release (see below)                                                                                                                                                                                         |
 
 CI runs formatting, clippy, the spec check and all tests on Windows, Linux and in the browser for every pull request.
 
