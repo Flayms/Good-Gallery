@@ -1,6 +1,43 @@
 # Changelog
 
 All notable changes to Good Gallery. Versions follow [Semantic Versioning](https://semver.org), entries are generated from [Conventional Commits](https://www.conventionalcommits.org).
+## [0.8.0](https://github.com/Flayms/Good-Gallery/releases/tag/v0.8.0) · 2026-11-30
+
+### ✨ Features
+
+- **gallery:** Drag beside the scrollbar where the years are; years cover the tiles below (#316) ([`1eafacb`](https://github.com/Flayms/Good-Gallery/commit/1eafacb11961576b7d94b7d644ef9aa95ff297e2))
+- **ui:** Scrollbars show only with the pointer over what they scroll; the sidebar's beside its rows (#317) ([`25f1cd1`](https://github.com/Flayms/Good-Gallery/commit/25f1cd12fc1b616924f3eaba3d5019ebafb0d652))
+- **gallery:** Autoscroll draws its own pointer, an arrow the way it scrolls (#318) ([`ec01621`](https://github.com/Flayms/Good-Gallery/commit/ec01621f660e4be32645fce892452d7d296636b9))
+- **selection:** Selected tiles shrink, the tick under the pointer, a magnifier opens while selecting (#319) ([`1b85048`](https://github.com/Flayms/Good-Gallery/commit/1b85048fe5b0626342fd4bd624f7c41a0d24beec))
+- **edit:** While straightening, what the crop cuts off shows dimmed around it (#320) ([`cebde90`](https://github.com/Flayms/Good-Gallery/commit/cebde90841361623ef47a83ac14770e873a2c07b))
+- **faces:** Resting on a face on Unconfirmed faces shows its whole photo beside it (#322) ([`9c96243`](https://github.com/Flayms/Good-Gallery/commit/9c962435a71ab3352e28927c35de87aad897fdce))
+
+### 🐛 Bug fixes
+
+- **sidebar:** Chevrons beside nested icons and names, libraries fold, leaf folders stay closed (#330) ([`53104f8`](https://github.com/Flayms/Good-Gallery/commit/53104f84a2ddaa60635c71b14b79635d615bd2ce))
+- **xtask:** Drop split files from the file-size list (#343) ([`143526d`](https://github.com/Flayms/Good-Gallery/commit/143526d02966e9230339afd241b40e005cadbdf3))
+
+### ♻️ Refactoring
+
+- Split domain::edit and app::gallery into modules by concept (#341) ([`6da3f30`](https://github.com/Flayms/Good-Gallery/commit/6da3f3060a0ace219fa598b9d31976cecdbc7dcf))
+- **app:** A job's event is what its feature applies (#342) ([`b220f3c`](https://github.com/Flayms/Good-Gallery/commit/b220f3ce531caa7f133cc9f3c3625035c8c10a4f))
+
+### 📝 Documentation
+
+- Fast test loop in AGENTS.md and a new-feature skill (#340) ([`c75f3ad`](https://github.com/Flayms/Good-Gallery/commit/c75f3ad82b9e0d3ae0c880160423bf27787d77f0))
+- **README:** Format ([`d21c0b4`](https://github.com/Flayms/Good-Gallery/commit/d21c0b434e09b00a39dba56116f654dc485b83b8))
+
+### 🔧 Maintenance
+
+- A second model reviews pull requests once lint and tests pass (#313) (#314) ([`076b82b`](https://github.com/Flayms/Good-Gallery/commit/076b82bbd8cb9cae9794a4d5e2504307b1596b28))
+- The agent review names its model; REQ-014-17 verified (#315) ([`3935a70`](https://github.com/Flayms/Good-Gallery/commit/3935a70ed818e0fa94b11b2422d11ef6770cd73a))
+- **edit:** Pin renders of saved recipes so a changed formula can't alter earlier edits unnoticed (#321) ([`811fbbd`](https://github.com/Flayms/Good-Gallery/commit/811fbbd8d0d7b0a795d4e6248c28231c9defc70c))
+- **gallery:** Autoscroll snapshot without the scrollbar that now fades in (#324) (#329) ([`a7b4b9c`](https://github.com/Flayms/Good-Gallery/commit/a7b4b9c40fc2f56914fe20d815dddb3b026f938b))
+- **xtask:** Check the dependencies between workspace crates (#338) ([`a0936d5`](https://github.com/Flayms/Good-Gallery/commit/a0936d508837fd147f1c189ea0cbd0a0f14236ad))
+- **xtask:** Keep source files under 800 lines (#339) ([`66187d6`](https://github.com/Flayms/Good-Gallery/commit/66187d621169042b7aa0af9e5f17de7cfc03a412))
+- Fetch every target's crates before the tests (#344) ([`c4cb4b0`](https://github.com/Flayms/Good-Gallery/commit/c4cb4b09cbb7be0da59d49e24766e4c88e5ed1e0))
+
+**Full changelog:** [v0.7.0...v0.8.0](https://github.com/Flayms/Good-Gallery/compare/v0.7.0...v0.8.0)
 ## [0.7.0](https://github.com/Flayms/Good-Gallery/releases/tag/v0.7.0) · 2026-11-09
 
 ### ✨ Features
