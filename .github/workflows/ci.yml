@@ -73,6 +73,9 @@ jobs:
       - name: Fetch exiftool, ffmpeg and libmpv
         shell: pwsh
         run: ./packaging/fetch-helpers.ps1
+      # The crates of every target, the browser version's too: REQ-019-12's test runs `cargo tree --offline` for wasm,
+      # which fails when the restored cache lacks one of them.
+      - run: cargo fetch --locked
       # nextest runs the test binaries in parallel, cargo test one after another; every test runs, so the uploaded
       # diffs show all failing snapshots (.config/nextest.toml). nextest doesn't run doctests, so cargo test does.
       - run: cargo nextest run --workspace --profile ci
@@ -121,6 +124,7 @@ jobs:
         with:
           tool: git-cliff@2.14.2,cargo-nextest@0.9.150
       # See the Windows tests.
+      - run: cargo fetch --locked
       - run: cargo nextest run --workspace --profile ci
         env:
           GG_REQUIRE_HELPERS: '1'
