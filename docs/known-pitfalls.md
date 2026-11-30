@@ -147,6 +147,7 @@ _Nothing at the moment._
 ## CI
 
 * **The ruleset on `main` requires checks named exactly `Lint` and `Test`**: renaming or splitting CI jobs leaves those checks "Expected — Waiting for status" forever and blocks merging. The `Lint` and `Test` jobs in `ci.yml` sum up the per-platform jobs; add a new job to their `needs`.
+* **Tests that run `cargo … --offline` need the crates downloaded first**: REQ-019-12's test runs `cargo tree --offline` for wasm, and the test jobs build only for the host. It passed only while main's restored cache happened to hold the wasm crates (`bumpalo`), so the test jobs run `cargo fetch --locked`, which downloads the crates of every target.
 * **CI tests Linux in an `ubuntu:26.04` container**: the `*_linux.png` snapshots come from its lavapipe and the video tests from its mpv 0.41. Rewrite the snapshots when the container's release changes. The release archive is built on `ubuntu-latest` (an older glibc runs on more distributions).
 
 ## Linux
